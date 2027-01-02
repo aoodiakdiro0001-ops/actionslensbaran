@@ -55,6 +55,6 @@ least-privilege permissions, timeout + concurrency) — findings vs clean.
 ## Buy
 
 $19 one-time (launch code **LAUNCH25** = 25% off → $14.25) at
-https://baranavi.gumroad.com/ — you are paying for the packaged release,
+https://baranavi.gumroad.com/l/vzsjh — you are paying for the packaged release,
 support and updates; the source here is MIT-licensed. Original clean-room
 tool; not affiliated with GitHub.
