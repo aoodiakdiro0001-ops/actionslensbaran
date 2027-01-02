@@ -1,0 +1,10 @@
+test_clean_workflow_has_zero_findings (test_actionslensbaran.TestActionsLensBaran.test_clean_workflow_has_zero_findings) ... ok
+test_cli_scan_dir_json_and_fail_on (test_actionslensbaran.TestActionsLensBaran.test_cli_scan_dir_json_and_fail_on) ... ok
+test_local_and_docker_uses_not_flagged_as_unpinned (test_actionslensbaran.TestActionsLensBaran.test_local_and_docker_uses_not_flagged_as_unpinned) ... ok
+test_missing_permissions_detected (test_actionslensbaran.TestActionsLensBaran.test_missing_permissions_detected) ... ok
+test_risky_workflow_catches_all_core_issues (test_actionslensbaran.TestActionsLensBaran.test_risky_workflow_catches_all_core_issues) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

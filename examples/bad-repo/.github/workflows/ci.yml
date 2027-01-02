@@ -1,0 +1,13 @@
+name: CI
+on: [push]
+permissions: write-all
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: somevendor/warm-cache@v2
+      - name: announce
+        run: echo "PR title: ${{ github.event.issue.title }}"
+      - name: deploy
+        run: ./deploy.sh ghp_1234567890abcdefghij
